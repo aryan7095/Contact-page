@@ -1,6 +1,6 @@
 # 📞 Contact Us Page  
 
-> A sleek and **responsive Contact Us page** built with **HTML, CSS, and JavaScript**, featuring form submissions powered by [Getform.io](https://getform.io/).  
+> A sleek and **responsive Contact Us page** built with **HTML, CSS, and JavaScript**,  
 
 <p align="center">
   <img src="assets/images/desktop-view.png" alt="Contact Us Page Preview" width="800">
@@ -18,8 +18,7 @@
 ## ✨ Features  
 
 ✅ **Fully responsive** on all devices  
-✅ **Modern & stylish** UI design  
-✅ **Email submission** via [Getform.io](https://getform.io/)  
+✅ **Modern & stylish** UI design    
 ✅ **Custom CSS animations** for smooth interactions  
 ✅ **Form validation** with JavaScript  
 ✅ **Bootstrap 5 integration** for enhanced styling  
